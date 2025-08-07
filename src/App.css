@@ -1,0 +1,204 @@
+  @import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@300;400;500;600;700&display=swap');
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body{
+  font-family: 'Fredoka', sans-serif;
+
+}
+.container{
+  max-width: 1140px;
+  margin-left: 15px;
+  margin-right: 15px;
+  margin: auto;
+}
+p{
+  color: #777;
+  line-height: 2;
+}
+input{
+  padding: 10px;
+  border: none;
+  outline: none;
+}
+h1 , h2 {
+  font-weight: 500;
+}
+
+.header{
+  width: 100%;
+  height: 150px;
+  background-color: #7c5dfa;
+  line-height: 100px;
+  border-radius: 0px 0px 50px 50px ;
+  color: white;
+  padding-left: 20px;
+}
+.header h1{
+  font-size: 25px;
+  font-weight: 500 ;
+}
+/* *********** end header ************** */
+.joblists .container , .job-details .container{
+  background-color: white;
+  border-radius: 30px;
+  padding: 40px 30px;
+  position: relative;
+  top: -50px;
+}
+/* *** filters  *** */
+.filter{
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+.filter .child-one , .filter .child-two , .filter .child-three{
+  height: 50px;
+  padding: 5px 20px 5px 40px;
+  border: #999 1px solid;
+  border-radius: 5px;
+  margin-bottom: 15px;
+  margin-right: 5px;
+}
+.filter .child-one{
+  position: relative;
+}
+.filter .child-one i{
+  position: absolute;
+  left: 15px;
+  top: 50% ;
+  transform: translateY(-50%);
+}
+@media (max-width: 630px) {
+  .filter .child-two{
+    display: none;
+  }
+  
+}
+.filter select{
+  border: none;
+  outline: none;
+  width: 100%;
+  height: 100%;
+}
+.filter .child-two .btn{
+  padding: 5px 15px;
+  font-size: 15px;
+  color: white;
+  background-color: #7c5dfa;
+  border-radius: 5px;
+  border: none;
+}
+
+/* ** jobs ** */
+.joblists .jobs{
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  margin: 80px 0 30px 0;
+}
+@media (max-width: 678px) {
+  .joblists .job{
+    margin: auto;
+    text-align: center;
+  }
+  
+}
+.joblists .job{
+  width: 320px;
+  margin-bottom: 50px;
+}
+.joblists .job img{
+  width: 55px;
+  margin-bottom: 15px;
+}
+
+/* **** تستخدم في اكثر من مكان  */
+.job .job-text{
+  margin-bottom: 25px;
+}
+.job .job-text .position{
+  line-height: 50px;
+  font-size: 20px;
+  font-weight: 500;
+  text-decoration: none;
+  color: #000;
+  cursor: pointer;
+}
+.job span{
+  color: #7c5dfa;
+}
+
+/* ********************    ********************** */
+.job-details .company{
+  display: flex;
+  justify-content: space-between;
+}
+.job-details .company button{
+  padding: 10px 20px;
+  background-color: #7c5dfa3b;
+  color: #7c5dfa;;
+  border-radius: 5px;
+  border: none;
+  cursor: pointer;
+}
+.job-details .job{
+  display: flex;
+  justify-content: space-between;
+  margin: 30px 0 ;
+}
+.job-details .job button{
+  padding: 10px 25px;
+  align-self: center;
+  background-color: #7c5dfa;
+  color: white;
+  border: none;
+  border-radius: 5px;
+}
+.job-details .requirements{
+  margin: 30px 0;
+}
+.job-details .requirements h2 , .job-details .responsibility h2{
+  margin-bottom: 25px;
+}
+.job-details .requirements ul , .job-details .responsibility ol {
+  margin-top: 15px ;
+  padding-left: 35px;
+}
+.job-details .requirements ul li , .job-details .responsibility ol li{
+  line-height: 2;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
